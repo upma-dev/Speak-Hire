@@ -1,5 +1,7 @@
 {
-  "recommendations": [
-    "blackboxapp.blackboxagent"
-  ]
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
